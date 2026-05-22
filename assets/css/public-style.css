@@ -1,0 +1,537 @@
+/* WP SmartBooking - Public Styles - Premium Design */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --wpsb-primary: #4f46e5;
+    --wpsb-primary-light: #818cf8;
+    --wpsb-primary-dark: #3730a3;
+    --wpsb-success: #059669;
+    --wpsb-success-light: #d1fae5;
+    --wpsb-danger: #dc2626;
+    --wpsb-danger-light: #fee2e2;
+    --wpsb-warning: #d97706;
+    --wpsb-warning-light: #fef3c7;
+    --wpsb-info: #0891b2;
+    --wpsb-info-light: #cffafe;
+    --wpsb-light: #f8fafc;
+    --wpsb-dark: #1e293b;
+    --wpsb-gray: #64748b;
+    --wpsb-border: #e2e8f0;
+    --wpsb-white: #ffffff;
+    --wpsb-shadow: 0 1px 3px rgba(0,0,0,0.1), 0 1px 2px rgba(0,0,0,0.06);
+    --wpsb-shadow-lg: 0 10px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1);
+    --wpsb-radius: 16px;
+    --wpsb-radius-sm: 10px;
+}
+
+/* Wrapper */
+.wpsb-booking-form-wrapper {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #f0f4ff 0%, #f8fafc 50%, #f0fdf4 100%);
+    min-height: 60vh;
+    color: var(--wpsb-dark);
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.wpsb-form-container {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+/* Card */
+.wpsb-form-card {
+    background: var(--wpsb-white);
+    border-radius: var(--wpsb-radius);
+    box-shadow: var(--wpsb-shadow-lg);
+    overflow: hidden;
+    border: 1px solid rgba(0,0,0,0.04);
+}
+
+/* Header */
+.wpsb-form-header {
+    background: linear-gradient(135deg, var(--wpsb-primary) 0%, var(--wpsb-primary-dark) 100%);
+    color: white;
+    padding: 40px 36px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.wpsb-form-header::before {
+    content: '';
+    position: absolute;
+    top: -40%;
+    right: -20%;
+    width: 250px;
+    height: 250px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+}
+
+.wpsb-form-title {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    position: relative;
+    z-index: 1;
+    color: #fff;
+}
+
+.preset-icon {
+    font-size: 42px;
+    display: inline-block;
+}
+
+.wpsb-form-description {
+    margin: 0;
+    font-size: 15px;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+}
+
+/* Step Indicators */
+.wpsb-steps-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 36px;
+    background: var(--wpsb-light);
+    border-bottom: 1px solid var(--wpsb-border);
+    gap: 0;
+}
+
+.wpsb-step-dot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    position: relative;
+}
+
+.wpsb-step-num {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--wpsb-border);
+    color: var(--wpsb-gray);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.wpsb-step-text {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--wpsb-gray);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: color 0.3s;
+}
+
+.wpsb-step-dot.active .wpsb-step-num {
+    background: var(--wpsb-primary);
+    color: white;
+    box-shadow: 0 0 0 4px rgba(79,70,229,0.2);
+}
+
+.wpsb-step-dot.active .wpsb-step-text {
+    color: var(--wpsb-primary);
+}
+
+.wpsb-step-dot.completed .wpsb-step-num {
+    background: var(--wpsb-success);
+    color: white;
+}
+
+.wpsb-step-dot.completed .wpsb-step-text {
+    color: var(--wpsb-success);
+}
+
+.wpsb-step-line {
+    width: 60px;
+    height: 3px;
+    background: var(--wpsb-border);
+    margin: 0 12px;
+    margin-bottom: 22px;
+    border-radius: 2px;
+}
+
+/* Form */
+.wpsb-booking-form {
+    padding: 36px;
+}
+
+.wpsb-form-step {
+    animation: wpsbFadeIn 0.4s ease;
+}
+
+@keyframes wpsbFadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Step Header */
+.wpsb-step-header {
+    margin-bottom: 28px;
+    padding-bottom: 18px;
+    border-bottom: 2px solid var(--wpsb-light);
+}
+
+.wpsb-step-header h3 {
+    margin: 0 0 4px 0;
+    color: var(--wpsb-dark);
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.wpsb-step-desc {
+    margin: 0;
+    color: var(--wpsb-gray);
+    font-size: 14px;
+}
+
+/* Field Groups */
+.wpsb-field-group {
+    margin-bottom: 22px;
+}
+
+.wpsb-label {
+    font-weight: 600;
+    color: var(--wpsb-dark);
+    margin-bottom: 8px;
+    display: block;
+    font-size: 14px;
+}
+
+.wpsb-input,
+.wpsb-booking-form .form-control {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1.5px solid var(--wpsb-border);
+    border-radius: var(--wpsb-radius-sm);
+    font-size: 15px;
+    font-family: 'Inter', sans-serif;
+    color: var(--wpsb-dark);
+    background: var(--wpsb-white);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    box-sizing: border-box;
+}
+
+.wpsb-input:focus,
+.wpsb-booking-form .form-control:focus {
+    outline: none;
+    border-color: var(--wpsb-primary);
+    box-shadow: 0 0 0 3px rgba(79,70,229,0.15);
+}
+
+.wpsb-hint {
+    display: block;
+    margin-top: 6px;
+    color: var(--wpsb-gray);
+    font-size: 13px;
+}
+
+.required {
+    color: var(--wpsb-danger);
+    font-weight: 700;
+}
+
+/* Slots */
+.wpsb-slots-container {
+    margin: 16px 0;
+}
+
+.wpsb-slots-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 12px;
+}
+
+.wpsb-slots-count {
+    margin: 0 0 16px;
+    font-size: 14px;
+    color: var(--wpsb-gray);
+}
+
+.wpsb-slot-btn {
+    padding: 14px 8px;
+    border: 2px solid var(--wpsb-border);
+    background: var(--wpsb-white);
+    border-radius: var(--wpsb-radius-sm);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    color: var(--wpsb-dark);
+    font-family: 'Inter', sans-serif;
+}
+
+.wpsb-slot-btn:hover:not(:disabled):not(.booked) {
+    border-color: var(--wpsb-primary);
+    background: #f0f0ff;
+    transform: translateY(-2px);
+    box-shadow: var(--wpsb-shadow);
+}
+
+.wpsb-slot-btn.selected {
+    border-color: var(--wpsb-success);
+    background: var(--wpsb-success-light);
+    color: #065f46;
+}
+
+.wpsb-slot-btn:disabled,
+.wpsb-slot-btn.booked {
+    opacity: 0.45;
+    cursor: not-allowed;
+    background: var(--wpsb-light);
+    color: #94a3b8;
+    text-decoration: line-through;
+}
+
+/* Loading */
+.wpsb-loading {
+    text-align: center;
+    padding: 40px;
+    color: var(--wpsb-gray);
+}
+
+.wpsb-spinner {
+    width: 32px;
+    height: 32px;
+    border: 3px solid var(--wpsb-border);
+    border-top-color: var(--wpsb-primary);
+    border-radius: 50%;
+    animation: wpsbSpin 0.7s linear infinite;
+    margin: 0 auto 12px;
+}
+
+.wpsb-spinner-small {
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255,255,255,0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: wpsbSpin 0.7s linear infinite;
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+@keyframes wpsbSpin {
+    to { transform: rotate(360deg); }
+}
+
+.wpsb-no-slots {
+    text-align: center;
+    padding: 32px;
+    background: var(--wpsb-light);
+    border-radius: var(--wpsb-radius-sm);
+    color: var(--wpsb-gray);
+    font-size: 15px;
+}
+
+/* Custom Fields */
+.wpsb-custom-fields {
+    background: var(--wpsb-light);
+    padding: 24px;
+    border-radius: var(--wpsb-radius-sm);
+    margin-top: 28px;
+    border: 1px solid var(--wpsb-border);
+}
+
+.wpsb-custom-fields h4 {
+    margin: 0 0 20px 0;
+    color: var(--wpsb-dark);
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.wpsb-field {
+    margin-bottom: 18px;
+}
+
+.wpsb-field label {
+    display: block;
+    font-weight: 600;
+    color: var(--wpsb-dark);
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.wpsb-field input,
+.wpsb-field select,
+.wpsb-field textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid var(--wpsb-border);
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+    color: var(--wpsb-dark);
+    background: var(--wpsb-white);
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+}
+
+.wpsb-field input:focus,
+.wpsb-field select:focus,
+.wpsb-field textarea:focus {
+    outline: none;
+    border-color: var(--wpsb-primary);
+    box-shadow: 0 0 0 3px rgba(79,70,229,0.15);
+}
+
+.wpsb-field textarea { resize: vertical; min-height: 100px; }
+
+/* Navigation Buttons */
+.wpsb-form-navigation {
+    display: flex;
+    gap: 14px;
+    justify-content: flex-end;
+    margin-top: 36px;
+    padding-top: 28px;
+    border-top: 2px solid var(--wpsb-light);
+}
+
+.wpsb-nav-btn {
+    padding: 13px 28px;
+    border-radius: var(--wpsb-radius-sm);
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 15px;
+    font-family: 'Inter', sans-serif;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.wpsb-nav-prev {
+    background: var(--wpsb-border);
+    color: var(--wpsb-dark);
+}
+
+.wpsb-nav-prev:hover {
+    background: #cbd5e1;
+}
+
+.wpsb-nav-next {
+    background: var(--wpsb-primary);
+    color: white;
+}
+
+.wpsb-nav-next:hover {
+    background: var(--wpsb-primary-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(79,70,229,0.3);
+}
+
+.wpsb-nav-submit {
+    background: var(--wpsb-success);
+    color: white;
+}
+
+.wpsb-nav-submit:hover {
+    background: #047857;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(5,150,105,0.3);
+}
+
+.wpsb-nav-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Alerts */
+.wpsb-alert {
+    padding: 16px 20px;
+    border-radius: var(--wpsb-radius-sm);
+    margin-top: 16px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.wpsb-alert-success {
+    background: var(--wpsb-success-light);
+    border: 1px solid #a7f3d0;
+    color: #065f46;
+}
+
+.wpsb-alert-danger {
+    background: var(--wpsb-danger-light);
+    border: 1px solid #fecaca;
+    color: #991b1b;
+}
+
+.wpsb-alert-info {
+    background: var(--wpsb-info-light);
+    border: 1px solid #a5f3fc;
+    color: #155e75;
+}
+
+.wpsb-alert-warning {
+    background: var(--wpsb-warning-light);
+    border: 1px solid #fde68a;
+    color: #92400e;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .wpsb-booking-form-wrapper { padding: 16px 12px; }
+    .wpsb-form-header { padding: 28px 20px; }
+    .wpsb-form-title { font-size: 20px; gap: 10px; }
+    .preset-icon { font-size: 32px; }
+    .wpsb-booking-form { padding: 24px 20px; }
+    .wpsb-steps-bar { padding: 20px 16px; }
+    .wpsb-step-line { width: 30px; margin: 0 6px; }
+    .wpsb-step-text { font-size: 10px; }
+    .wpsb-slots-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .wpsb-slot-btn { padding: 10px 6px; font-size: 13px; }
+    .wpsb-form-navigation { flex-direction: column; gap: 10px; }
+    .wpsb-nav-btn { width: 100%; justify-content: center; }
+}
+
+@media (max-width: 480px) {
+    .wpsb-slots-grid { grid-template-columns: repeat(2, 1fr); }
+    .wpsb-step-num { width: 30px; height: 30px; font-size: 12px; }
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+    .wpsb-booking-form-wrapper { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
+    .wpsb-form-card { background: #1e293b; border-color: #334155; color: #e2e8f0; }
+    .wpsb-form-header { background: linear-gradient(135deg, #312e81 0%, #1e1b4b 100%); }
+    .wpsb-steps-bar { background: #0f172a; border-color: #334155; }
+    .wpsb-step-header { border-color: #334155; }
+    .wpsb-step-header h3, .wpsb-label, .wpsb-field label { color: #e2e8f0; }
+    .wpsb-step-desc, .wpsb-hint { color: #94a3b8; }
+    .wpsb-input, .wpsb-field input, .wpsb-field select, .wpsb-field textarea,
+    .wpsb-booking-form .form-control { background: #0f172a; border-color: #334155; color: #e2e8f0; }
+    .wpsb-input:focus, .wpsb-field input:focus, .wpsb-field select:focus { border-color: var(--wpsb-primary-light); background: #1e293b; }
+    .wpsb-slot-btn { background: #0f172a; border-color: #334155; color: #e2e8f0; }
+    .wpsb-slot-btn:hover:not(:disabled) { border-color: var(--wpsb-primary-light); background: #1e1b4b; }
+    .wpsb-custom-fields { background: #0f172a; border-color: #334155; }
+    .wpsb-no-slots { background: #0f172a; }
+}
+
+/* Print */
+@media print {
+    .wpsb-booking-form-wrapper { background: white; }
+    .wpsb-form-navigation { display: none; }
+    .wpsb-steps-bar { display: none; }
+}
